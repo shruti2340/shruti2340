@@ -1,134 +1,102 @@
-<!-- A living portfolio: github.com/shruti2340 -->
+<!-- Shruti Akolkar | personal developer page -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:243B55,100:36BCF7&height=190&section=header&text=SHRUTI%20AKOLKAR&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=SOFTWARE%20%7C%20DATA%20%7C%20BUILDING&descAlignY=60&descSize=14" width="100%" alt="Shruti Akolkar portfolio banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFDD00,55:FFE66D,100:FAF8F0&height=175&section=header&text=Hey,%20I'm%20Shruti!&fontSize=42&fontColor=222222&fontAlignY=42&desc=I%20build%20things,%20learn%20in%20public%20%26%20share%20the%20process.&descAlignY=66&descSize=14&descColor=333333" width="100%" alt="Warm yellow profile header" />
 
-  <a href="https://www.linkedin.com/in/shruti-akolkar-b39317289"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/Shruti_ako1234/"><img src="https://img.shields.io/badge/CODE_WITH_ME-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:shrutiakollar123@gmail.com"><img src="https://img.shields.io/badge/CONTACT-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <h2>Developer in progress. Builder by curiosity. ☕</h2>
+  <p>MCA student · Pune, India · Software development & data</p>
 
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=620&lines=I+like+turning+real+problems+into+working+software.;Currently+building%3A+Food+BNB.;Learning+Java%2C+DSA+and+backend+engineering." alt="Rotating introduction" />
+  <a href="https://www.linkedin.com/in/shruti-akolkar-b39317289"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-222222?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Shruti_ako1234/"><img src="https://img.shields.io/badge/Find_me_on_LeetCode-FFDD00?style=for-the-badge&logo=leetcode&logoColor=222222" alt="LeetCode" /></a>
+  <a href="https://github.com/shruti2340"><img src="https://img.shields.io/badge/Explore_my_GitHub-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
 ---
 
-## 01 / The person behind the commits
+## A little about me
 
-I'm an MCA student at **JSPM's Rajarshi Shahu College of Engineering, Pune**, with a BCA background (CGPA **8.84**).
+I'm pursuing my **MCA at JSPM's Rajarshi Shahu College of Engineering, Pune**, after completing my BCA with an **8.84 CGPA**.
 
-I’m drawn to the space between an everyday problem and a useful product: understanding the workflow, shaping the data, building the interface, and making the pieces work together. I also enjoy analytics and research where technology meets real-world constraints.
-
-**My current direction:** become a stronger software developer by building end-to-end projects and getting consistent with problem solving.
+I like taking a practical problem, understanding how people use a system, and figuring out how software can make that experience smoother. Right now, I'm growing my foundations in Java, data structures, databases and backend development — while continuing to explore analytics.
 
 ---
 
-## 02 / On the workbench
+## What I'm spending time on
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <strong>🔨 BUILDING</strong><br /><br />
-      <strong>Food BNB</strong><br />
-      A browser-based ordering and management experience for a college canteen.
+    <td width="50%" valign="top">
+
+### 🍽️ Building — Food BNB
+
+A college canteen ordering experience designed to reduce queues and make order status easier to follow.
+
+**Working through:** menu browsing, order placement, wallet flow, order history and admin order management.
+
+<sub>Node.js · Supabase · SQL · Tailwind CSS</sub>
+
     </td>
-    <td width="33%" valign="top">
-      <strong>🧠 PRACTISING</strong><br /><br />
-      <strong>Java + DSA</strong><br />
-      Strengthening programming fundamentals, data structures, and problem-solving.
-    </td>
-    <td width="33%" valign="top">
-      <strong>🔭 EXPLORING</strong><br /><br />
-      <strong>Backend engineering</strong><br />
-      SQL, APIs, database design, and the path towards Spring Boot.
+    <td width="50%" valign="top">
+
+### 💻 Learning — Java & DSA
+
+Building stronger programming fundamentals one concept and problem at a time.
+
+**Currently focusing on:** OOP, data structures, problem-solving, SQL and the next steps towards Spring Boot.
+
     </td>
   </tr>
 </table>
 
-## 03 / Featured build — Food BNB
+## Things I've made
 
-> **The problem:** canteen ordering can mean queues, manual coordination, and limited visibility into order status.
+### 📊 Cognizant Revenue Dashboard
+An interactive Power BI dashboard exploring revenue data with visuals and DAX measures.
 
-**The product direction:** let students browse the menu and place orders online, while giving admins a clearer way to manage orders and menu operations.
+[Take a look at the project →](https://github.com/shruti2340/Cognizant-Revenue-Dashboard)
 
-| Student side | Admin side |
-|---|---|
-| Browse menu and categories | Manage menu items |
-| Place and review orders | Track and update orders |
-| Wallet and transaction history | View order activity |
+### 📈 Superstore Sales Analytics
+A data analytics project exploring sales performance and business patterns.
 
-**Stack:** Node.js · Supabase · SQL · Tailwind CSS  
-**Status:** In progress — this is a college project, so the feature set is evolving.
-
-```text
-Student → Menu → Place order → Order status → Order history
-                         ↓
-                  Admin order management
-                         ↓
-                  Database (Supabase)
-```
-
-## 04 / Other things I've built
-
-<details>
-  <summary><strong>📊 Cognizant Revenue Dashboard</strong> — Power BI / DAX</summary>
-  <br />
-  An interactive revenue dashboard built to explore business performance through report visuals and DAX measures.
-  <br />
-  <a href="https://github.com/shruti2340/Cognizant-Revenue-Dashboard">Open repository →</a>
-</details>
-
-<details>
-  <summary><strong>📈 Superstore Sales Analytics</strong> — Data analysis</summary>
-  <br />
-  An analytics project exploring sales data and business performance.
-  <br />
-  <a href="https://github.com/shruti2340/superstore-sales-analytics">Open repository →</a>
-</details>
-
-## 05 / Research with a real-world lens
-
-**A Study on Metaverse-Driven Healthcare Systems with New Approaches for Rural India Contexts**
-
-A research project exploring how metaverse-enabled healthcare concepts could be adapted to rural contexts, with attention to low-connectivity realities and accessibility.
+[Explore the repository →](https://github.com/shruti2340/superstore-sales-analytics)
 
 ---
 
-## 06 / Tools I reach for
+## Beyond code
+
+**Research:** *A Study on Metaverse-Driven Healthcare Systems with New Approaches for Rural India Contexts.*
+
+I explored how metaverse-driven healthcare ideas could be adapted for rural communities, keeping connectivity limitations and accessibility in view.
+
+---
+
+## My toolkit
 
 <div align="center">
 
-| PROGRAMMING | WEB & BACKEND | DATA |
-|:---:|:---:|:---:|
-| Java · Python · C++ | HTML · CSS · JavaScript | Power BI · DAX |
-| SQL | Node.js · Tailwind CSS | Excel |
-| OOP · DSA (learning) | Supabase | MySQL |
+![Java](https://img.shields.io/badge/Java-222222?style=flat-square&logo=openjdk&logoColor=FFDD00)
+![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=FFDD00)
+![C++](https://img.shields.io/badge/C++-222222?style=flat-square&logo=cplusplus&logoColor=FFDD00)
+![SQL](https://img.shields.io/badge/SQL-222222?style=flat-square&logo=mysql&logoColor=FFDD00)
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=FFDD00)
+![HTML5](https://img.shields.io/badge/HTML5-222222?style=flat-square&logo=html5&logoColor=FFDD00)
+![CSS3](https://img.shields.io/badge/CSS3-222222?style=flat-square&logo=css3&logoColor=FFDD00)
+![Node.js](https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=FFDD00)
+![Supabase](https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=FFDD00)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-222222?style=flat-square&logo=tailwindcss&logoColor=FFDD00)
+![Power BI](https://img.shields.io/badge/Power_BI-222222?style=flat-square&logo=powerbi&logoColor=FFDD00)
+![Excel](https://img.shields.io/badge/Excel-222222?style=flat-square&logo=microsoftexcel&logoColor=FFDD00)
+![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=FFDD00)
 
 </div>
 
 ---
 
-## 07 / The activity, not just the badges
-
 <div align="center">
-  <h3>GitHub contribution trail</h3>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shruti2340&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=f8fafc&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-
-  <h3>Problem-solving corner</h3>
-  <a href="https://leetcode.com/u/Shruti_ako1234/">
-    <img src="https://leetcard.jacoblin.cool/Shruti_ako1234?theme=dark&font=Baloo&ext=heatmap" width="100%" alt="LeetCode statistics and activity for Shruti" />
-  </a>
-
-  <h3>GitHub snapshot</h3>
-  <img src="https://github-readme-stats.vercel.app/api?username=shruti2340&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=c9d1d9&icon_color=38bdf8" height="155" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shruti2340&layout=compact&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=c9d1d9" height="155" alt="Most used languages" />
-</div>
-
----
-
-<div align="center">
-  <h3>Not trying to know everything. Trying to build, understand, and get better.</h3>
-  <sub>Thanks for visiting — explore a repository, check out my LeetCode, or say hello.</sub>
+  <h2>Thanks for stopping by!</h2>
+  <p>If something I'm building interests you, explore the repositories or connect with me.</p>
+  <a href="https://github.com/shruti2340"><img src="https://img.shields.io/badge/See_what_I'm_building-FFDD00?style=for-the-badge&logo=github&logoColor=222222" alt="Explore projects" /></a>
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:243B55,100:101827&height=90&section=footer" width="100%" alt="" />
+  <sub>Made with curiosity, late-night debugging, and a little ☕.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FAF8F0,60:FFE66D,100:FFDD00&height=90&section=footer" width="100%" alt="" />
 </div>
